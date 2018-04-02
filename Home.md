@@ -1,4 +1,4 @@
-just a poc for bust details listing
+just a poc for bus details listing   
 watch Demo @ https://youtu.be/g64hVsh2dgg
 # screenshot 1
 ![input form](https://preview.ibb.co/kcpjqH/input.png)   
